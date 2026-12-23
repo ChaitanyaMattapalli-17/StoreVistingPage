@@ -9,7 +9,7 @@ export const siteConfig = {
   // PLACEHOLDER: brand name shown in the navbar, footer and page titles
   name: "M. CHIRANJEEVULU HARDWARES",
   tagline: "Groupby Ganesh Plywoods",
-  url: "https://example.com",
+  url: "https://m-chiranjeevulu-hardwares.netlify.app",
   description:
     "Quality plywood, trusted hardware and essential building materials — all under one roof.",
 
