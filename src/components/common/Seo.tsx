@@ -25,11 +25,11 @@ export function Seo({ title, description, image = siteConfig.images.hero }: Prop
     setMeta("property", "og:site_name", siteConfig.name);
     setMeta("property", "og:title", siteConfig.name);
     setMeta("property", "og:description", description);
-    setMeta("property", "og:image", new URL(image, window.location.origin).toString());
+    setMeta("property", "og:image", `${siteConfig.url}/G.png`);
     setMeta("property", "og:url", window.location.href);
     setMeta("name", "twitter:title", siteConfig.name);
     setMeta("name", "twitter:description", description);
-    setMeta("name", "twitter:image", new URL(image, window.location.origin).toString());
+    setMeta("name", "twitter:image", `${siteConfig.url}/G.png`);
   }, [title, description, image]);
   return null;
 }
