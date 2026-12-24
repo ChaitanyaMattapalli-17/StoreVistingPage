@@ -1,6 +1,6 @@
 # Plywood & Hardware Store — Website
 
-React + TypeScript + Vite + Tailwind CSS v4 + Motion + React Router. A catalogue and enquiry site (no prices, no checkout).
+React  + TypeScript + Vite + Tailwind CSS v4 + Motion + React Router. A catalogue and enquiry site (no prices, no checkout).
 
 ## Run it
 
