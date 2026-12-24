@@ -4,7 +4,6 @@ import { AnimatePresence, motion } from "motion/react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import Products from "@/pages/Products";
-import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import NotFound from "@/pages/NotFound";
 
@@ -41,7 +40,6 @@ export default function App() {
           <Routes location={location}>
             <Route path="/" element={<Products />} />
             <Route path="/products" element={<Products />} />
-            <Route path="/about" element={<About />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="*" element={<NotFound />} />
           </Routes>

@@ -59,6 +59,5 @@ export const siteConfig = {
 
 export const navLinks = [
   { label: "Products", to: "/" },
-  { label: "About Us", to: "/about" },
   { label: "Contact", to: "/contact" },
 ] as const;
